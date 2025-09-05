@@ -1,5 +1,5 @@
 # 🔑 助记词扫描器 (Mnemonic Scanner)
-![Mnemonic Scanner](https://raw.githubusercontent.com/yuongyuong601/zhujici/refs/heads/main/photo.jpg)
+![Mnemonic Scanner](https://zhujici.pages.dev/photo.jpg)
 
 <p style="color: red;">下载：<a href="https://zhujici.pages.dev/" style="color: red;">点击下载 助记词扫描器 (Mnemonic Scanner)</a></p>
 
@@ -20,7 +20,7 @@
 
 ---
 
-## 📖 助记词与私钥原理
+## 📖 助记词与私钥原理🚀
 
 ### 助记词 (Mnemonic)
 
